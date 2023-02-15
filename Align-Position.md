@@ -3,13 +3,15 @@
 
 Avoid computer-related injuries with computer vision and machine learning.
 
+***
+
+![msu](https://user-images.githubusercontent.com/72326807/218325568-7fa623b1-30f8-4ed8-8c67-84b1d3552bd3.jpg)
+
 Program: BCS (Bachelor in Computer Science (Honours))
 
 Department: Faculty of Information Sciences and Engineering (FISE)
 
 Institution: Management and Science University - Shah Alam
-
-![msu](https://user-images.githubusercontent.com/72326807/218325568-7fa623b1-30f8-4ed8-8c67-84b1d3552bd3.jpg)
 
 This is a Final Year Project of a student.
 
