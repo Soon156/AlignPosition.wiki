@@ -6,7 +6,6 @@ Avoid computer-related injuries with computer vision and machine learning.
 
 ***
 
-## Description:
 AlignPosition is an advanced open-source software designed to provide comprehensive parental control features, break management, privacy and security measures, as well as posture monitoring. The application aims to create a safe and productive computing environment for users while promoting healthy device usage habits and maintaining privacy.
 
 ## Key Features:
