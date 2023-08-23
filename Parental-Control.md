@@ -1,4 +1,3 @@
-# Parental Control
 ![Screenshot 2023-08-24 014053](https://github.com/Soon156/AlignPosition/assets/72326807/47250a39-6697-434d-a639-b89a296ec52c)
 
 ## Computer Access Time
