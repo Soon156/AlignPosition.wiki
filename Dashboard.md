@@ -1,6 +1,6 @@
 # First-time launch
-![Screenshot 2023-08-24 014042](https://github.com/Soon156/AlignPosition/assets/72326807/b3abfc17-8e00-4dec-a4d2-6849f751d314)
-The app will ask the user to prompt the PIN to secure the data
+![image](https://github.com/Soon156/AlignPosition/assets/72326807/d105606e-957a-4ed6-b999-62039ad187dc)
+The app will ask the user to prompt the PIN to secure the data and use for parental control.
 
 # Total Use Time - Default page
 ![Screenshot 2023-08-24 014028](https://github.com/Soon156/AlignPosition/assets/72326807/55521b9a-ef47-414c-90f7-2a35eadd2ef2)
