@@ -3,7 +3,7 @@ Need to be updated
 The app will ask the user to prompt the PIN to secure the data and use for parental control.
 
 # Total Use Time - Default page
-![Screenshot 2023-08-24 014028](https://github.com/Soon156/AlignPosition/assets/72326807/55521b9a-ef47-414c-90f7-2a35eadd2ef2)
+Need to be updated
 The total use time of the latest 7 days will be shown in the chart.
 
 
