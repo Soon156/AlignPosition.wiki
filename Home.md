@@ -25,11 +25,8 @@ Track application-specific usage time to better understand usage patterns.
 Monitor and manage the overall device usage time to promote balanced usage habits.
 
 ### Dashboard:
-Provide a user-friendly dashboard to initiate usage time monitoring and posture detection.
+Provide a user-friendly dashboard to initiate usage time monitoring, posture detection and bad count.
 Utilize the camera for posture detection and present visual data in two charts: application use time and total use time.
-
-### Calibration:
-Offer a calibration process to define good and bad posture, facilitating accurate posture monitoring.
 
 ### Overlay Window:
 Display a transparent and non-intrusive overlay window during usage time monitoring.
