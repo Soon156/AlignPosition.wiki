@@ -1,8 +1,8 @@
 # Login
-![Screenshot 2023-08-24 014042](https://github.com/Soon156/AlignPosition/assets/72326807/b3abfc17-8e00-4dec-a4d2-6849f751d314)
+Need to be updated
 
 # Parental Page
-![Screenshot 2023-08-24 014053](https://github.com/Soon156/AlignPosition/assets/72326807/47250a39-6697-434d-a639-b89a296ec52c)
+Need to be updated
 
 ## Computer Access Time
 The main function of parental control is to limit the use of computers at certain times.
@@ -10,17 +10,15 @@ The main function of parental control is to limit the use of computers at certai
 ## Total Use Time
 Set to limit the total use time for a day, followed by the monitoring time in the dashboard.
 
-## Others
+
+## Parental Control Settings
 ### Extract & Restore Data
 Extract and restore the user's total use time, app use time, and parental settings in a .zip file. The extract file will be output on the desktop.
 
 ### Change PIN
 Allow user to change their PIN
 
-### Reset Parental Control Settings
-![Screenshot 2023-08-24 023235](https://github.com/Soon156/AlignPosition/assets/72326807/4132f22f-7803-4aee-93c8-2352547a255e)
-
-This will reset all the parental settings including the **computer access time** and **limit on total use times**.
+### Need be add
 
 ### Notification
 ![Screenshot 2023-08-24 014304](https://github-production-user-asset-6210df.s3.amazonaws.com/72326807/262755577-e0229e2f-391a-4e07-8335-03bede525635.png)
