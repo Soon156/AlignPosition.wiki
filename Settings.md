@@ -1,4 +1,4 @@
-![Screenshot 2023-08-24 014105](https://github.com/Soon156/AlignPosition/assets/72326807/289df302-c595-49dd-8178-7bb1d68c9103)
+<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/ee84918a-11e2-41eb-8147-23342be24b80">
 
 ## Autostart
 Enabled will allow the app to start along with Windows.
