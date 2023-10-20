@@ -6,7 +6,7 @@ This window is used to indicate to the user whether they are in bad or good post
 ![Screenshot 2023-08-24 014227](https://github.com/Soon156/AlignPosition/assets/72326807/6b242d45-1d5e-4907-811b-b2828009f592)
 
 ### Customization of picture for overlay window
-1. Locate where the program install - C:\Users\*Your UserName Here*\AppData\Local\Programs\AlignPosition  (Default path)
+1. Locate where the program is installed - C:\Program Files\Align Position  (Default path)
 2. Find & replace the 'overlay-pic.png' with the picture you wish to replace with the same naming under the folder 'Resources'
 3. Restart the program
 
@@ -22,4 +22,4 @@ Provide a more convenient way to interact with the control of monitoring.
 # Notifications
 <img width="297" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/ff7e9a08-03d4-4586-ba6b-1fce4a1b3f70">
 
-When user is stay in bad posture for too long (5 minutes), the notifications will pop out
+When the user is staying in a bad posture for too long (1 minutes), the notifications will pop out
