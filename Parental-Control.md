@@ -2,7 +2,7 @@
 <img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/09843d16-1f93-4229-9174-8e836685bef5">
 
 # Parental Page
-<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/ddc642d1-8c59-4781-beb6-a660920a29b0">
+<img width="880" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/2b089311-580f-448d-82f9-64930df52461">
 
 ## Computer Access Time
 The main function of parental control is to limit the use of computers at certain times.
