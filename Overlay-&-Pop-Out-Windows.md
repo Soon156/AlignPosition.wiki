@@ -16,10 +16,3 @@ This window is used to indicate to the user whether they are in bad or good post
 ![Screenshot 2023-08-24 014037](https://github.com/Soon156/AlignPosition/assets/72326807/96a206dc-db6d-48ff-b761-c5792fd2ca1a)
 
 Provide a more convenient way to interact with the control of monitoring. 
-
-***
-
-# Notifications
-<img width="297" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/ff7e9a08-03d4-4586-ba6b-1fce4a1b3f70">
-
-When the user is staying in a bad posture for too long (1 minutes), the notifications will pop out
