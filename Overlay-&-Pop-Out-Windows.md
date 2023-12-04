@@ -13,6 +13,6 @@ This window is used to indicate to the user whether they are in bad or good post
 ***
 
 # Pop Out Windows
-![Screenshot 2023-08-24 014037](https://github.com/Soon156/AlignPosition/assets/72326807/96a206dc-db6d-48ff-b761-c5792fd2ca1a)
+![image](https://github.com/Soon156/AlignPosition/assets/72326807/3ff26ac0-1686-4aee-a282-4806a6d75a99)
 
-Provide a more convenient way to interact with the control of monitoring. 
+* Provide a more convenient way to interact with the control of monitoring.
