@@ -4,14 +4,12 @@
 The app will ask the user to prompt the PIN to secure the data and use it for parental control.
 
 # Total Use Time - Default page
-<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/8ce75e48-ac4d-49d4-a596-9013aff05b12">
-
+<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/f6763a90-448f-47d3-adb9-3b26a4780b41">
 The total use time of the latest 7 days will be shown in the chart.
 
 
 # App Use Time
-<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/7ebc4a51-6be3-4e21-b48e-946d57647167">
-
+<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/0669a3aa-7f8b-4cf6-896a-e370a7c8276b">
 The top 7 use time app and the latest 7 days of records will be shown in the chart along with the total use time for each app.
 
 # Total Bad Posture
