@@ -2,7 +2,7 @@
 <img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/3def5397-6803-40fa-abb3-7a7fb584be9c">
 
 * The app will ask the user to prompt the PIN to secure the data and use it for parental control.
-* The left side is the `menu bar` for 3 entries: `[Dashboard]https://github.com/Soon156/AlignPosition/wiki/Dashboard#total-use-time---default-page`, `[Parental Control]https://github.com/Soon156/AlignPosition/wiki/Parental-Control` and `[Setting]https://github.com/Soon156/AlignPosition/wiki/Settings`.
+* The left side is the `Menu Bar` for 3 entries: [Dashboard](https://github.com/Soon156/AlignPosition/wiki/Dashboard#total-use-time---default-page), [Parental Control](https://github.com/Soon156/AlignPosition/wiki/Parental-Control) and [Setting](https://github.com/Soon156/AlignPosition/wiki/Settings).
 
 # Total Use Time - Default page
 <img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/f6763a90-448f-47d3-adb9-3b26a4780b41">
