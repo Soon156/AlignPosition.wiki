@@ -9,6 +9,14 @@ Avoid computer-related injuries with computer vision and machine learning.
 AlignPosition is an advanced open-source software designed to provide comprehensive parental control features, break management, privacy and security measures, as well as posture monitoring. The application aims to create a safe and productive computing environment for users while promoting healthy device usage habits and maintaining privacy.
 
 ## Key Features:
+### Position Monitoring:
+Utilize the camera for posture detection
+
+### Computer, Program and BadPosture Time Tracking:
+![image](https://github.com/Soon156/AlignPosition/assets/72326807/543893be-ea9c-4af1-b931-6e776c171a10)
+
+Provide a user-friendly dashboard to initiate usage time monitoring, posture detection and bad count.
+Track application-specific usage time to understand usage patterns better in a visual way.
 
 ### Parental Control:
 ![image](https://github.com/Soon156/AlignPosition/assets/72326807/07f40cfe-c7f6-4791-a4cc-d2f240ee45b6)
@@ -19,28 +27,9 @@ Set specific usage time schedules to control when the computer can be accessed.
 ### Break Management:
 Remind users to take breaks at predefined intervals to prevent prolonged screen time.
 
-### Privacy and Security:
-Encrypt all user data to ensure protection against unauthorized access.
-
-### App and Total Use Time Tracking:
-![image](https://github.com/Soon156/AlignPosition/assets/72326807/543893be-ea9c-4af1-b931-6e776c171a10)
-
-Track application-specific usage time to better understand usage patterns.
-Monitor and manage the overall device usage time to promote balanced usage habits.
-
-### Dashboard:
-
-Provide a user-friendly dashboard to initiate usage time monitoring, posture detection and bad count.
-Utilize the camera for posture detection and present visual data in two charts: application use time and total use time.
-
 ### Overlay Window:
 Display a transparent and non-intrusive overlay window during usage time monitoring.
-If the user adopts a bad posture, the overlay window will subtly pop up to notify them without causing annoyance.
-
-### Customization Options:
-
-Enable users to extract and restore backup usage time data, ensuring data preservation.
-Facilitate easy settings reset for user convenience.
+If the user adopts a bad posture, the overlay window will subtly pop up to notify them without annoying them.
 
 ## Why Align Position?
 Align Position is a versatile tool for families and individuals aiming to manage screen time, protect privacy, and encourage healthier device usage habits. The application's focus on privacy, security, and posture monitoring sets it apart from conventional parental control software.
