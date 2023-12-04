@@ -10,7 +10,7 @@ AlignPosition is an advanced open-source software designed to provide comprehens
 
 ## Key Features:
 ### Position Monitoring:
-Utilize the camera for posture detection
+Utilize the camera for posture detection.
 
 ### Computer, Program and BadPosture Time Tracking:
 ![image](https://github.com/Soon156/AlignPosition/assets/72326807/543893be-ea9c-4af1-b931-6e776c171a10)
