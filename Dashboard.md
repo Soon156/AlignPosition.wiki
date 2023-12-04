@@ -1,5 +1,5 @@
 # First-time launch
-<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/d29b4b17-71cf-4a68-b1e3-1a64e1f6dd3f">
+<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/3def5397-6803-40fa-abb3-7a7fb584be9c">
 
 The app will ask the user to prompt the PIN to secure the data and use it for parental control.
 
