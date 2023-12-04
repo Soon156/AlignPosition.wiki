@@ -9,7 +9,7 @@
 
 * The total use time of the latest 7 days will be shown in the chart.
 * The `Today Use Time` shows the total computer use time of today.
-* The blue window icon beside the `Today Use Time` label will summon a [small window](https://github.com/Soon156/AlignPosition/wiki/Overlay-&-Pop-Out-Windows).
+* The blue window icon beside the `Today Use Time` label will summon a [small window/pop-out window](https://github.com/Soon156/AlignPosition/wiki/Overlay-&-Pop-Out-Windows#pop-out-windows).
 * The `Green Big Button` is to activate posture detection and use time tracking.
 * The `Refresh` button is to update the chart with the latest data.
 * The `Program Use Time` button is to switch between different charts.
