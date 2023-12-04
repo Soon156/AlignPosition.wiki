@@ -13,7 +13,7 @@ The total use time of the latest 7 days will be shown in the chart.
 The top 7 use time app and the latest 7 days of records will be shown in the chart along with the total use time for each app.
 
 # Total Bad Posture
-<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/7f098d9d-a846-40e7-b572-5587c46cbee0">
+<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/e07fa975-2ac1-4c6f-9968-48d58e07d0fb">
 
 The total bad posture count for the last 7 days will be shown in the chart.
 
