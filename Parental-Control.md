@@ -1,30 +1,31 @@
 # Login
-<img width="834" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/09843d16-1f93-4229-9174-8e836685bef5">
+<img width="880" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/88157280-7f27-4843-a935-e75107867ce4">
 
 # Parental Page
-<img width="880" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/2b089311-580f-448d-82f9-64930df52461">
+<img width="880" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/96f95336-116b-49b0-828a-46d0ff372935">
 
-## Computer Access Time
-The main function of parental control is to limit the use of computers at certain times.
+## Time Limit
+Limit the total use time of computers per day.
 
-## Total Use Time
-Set to limit the total use time for a day, followed by the monitoring time in the dashboard.
+## Time Table
+To limit the access time of the computer.
 
-* A [Over Today Use Time](https://github.com/Soon156/AlignPosition/wiki/Notification-Explained#over-use-time-notification) notification will be sent to notify the user the use time limit has been reached. 
+* When the limit of use time/access time is reached, a [Over Today Use Time](https://github.com/Soon156/AlignPosition/wiki/Notification-Explained#over-use-time-notification) notification will be sent.
+* The computer will turn to sleep mode in 5 minutes, and the user can cancel the action from the entry of the notification,
 ***
 
 
 ## Parental Control Settings
-<img width="195" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/17c07fdf-6eb6-4d26-b2f1-6740f46d6650">
+![image](https://github.com/Soon156/AlignPosition/assets/72326807/3df771da-10de-46f1-85fe-beb3997c15b7)
 
 ### Monitoring
-If this is activated, the app will start to monitor when the app is started
+If this is activated, the app will auto-start the detection when the app is started.
 
 ### Reset
-All the parental settings will be removed.
+All the parental settings will be reset to default.
 
 ### Extract & Restore Data
-Extract and restore the user's total use time, app use time, and parental settings in a .zip file. The extract file will be output on the desktop.
+Extract and restore the user's total use time, app use time, and parental settings in a .zip file. The extracted data can be found on the desktop.
 
 ### Change PIN
 Allow user to change their PIN
