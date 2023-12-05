@@ -10,6 +10,7 @@ The main function of parental control is to limit the use of computers at certai
 ## Total Use Time
 Set to limit the total use time for a day, followed by the monitoring time in the dashboard.
 
+* A [Over Today Use Time](https://github.com/Soon156/AlignPosition/wiki/Notification-Explained#over-use-time-notification) notification will be sent to notify the user the use time limit has been reached. 
 ***
 
 
