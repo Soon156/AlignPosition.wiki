@@ -1,3 +1,10 @@
+## Break Reminder
+![Screenshot 2023-08-24 014420](https://github.com/Soon156/AlignPosition/assets/72326807/79af06b5-49d0-4e42-8fd6-228b154f18db)
+
+* When there is a hit on the set break time, the notification will show to the user when the option is allowed.
+
+***
+
 ## Break Notifications
 <img width="297" alt="image" src="https://github.com/Soon156/AlignPosition/assets/72326807/ff7e9a08-03d4-4586-ba6b-1fce4a1b3f70">
 
