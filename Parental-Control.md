@@ -20,18 +20,10 @@ Set to limit the total use time for a day, followed by the monitoring time in th
 If this is activated, the app will start to monitor when the app is started
 
 ### Reset
-All the parental setting will be remove
+All the parental settings will be removed.
 
 ### Extract & Restore Data
 Extract and restore the user's total use time, app use time, and parental settings in a .zip file. The extract file will be output on the desktop.
 
 ### Change PIN
 Allow user to change their PIN
-
-
-***
-
-## Notification
-![Screenshot 2023-08-24 014304](https://github-production-user-asset-6210df.s3.amazonaws.com/72326807/262755577-e0229e2f-391a-4e07-8335-03bede525635.png)
-
-When the user meets the total use time or the limit of access time, a notification will show. Users may choose to cancel the action of sleep by interacting with the notification. A window will pop out to ask for a PIN to authorize this action, if not the computer will sleep.
