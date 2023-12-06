@@ -18,10 +18,14 @@ To limit the access time of the computer.
 ***
 
 ## Parental Control Settings
-![image](https://github.com/Soon156/AlignPosition/assets/72326807/3df771da-10de-46f1-85fe-beb3997c15b7)
 
-### Monitoring
+![image](https://github.com/Soon156/AlignPosition/assets/72326807/9002dfab-d4ba-465c-89b0-b3fc4a29ba81)
+
+### Monitoring state
 If this is activated, the app will auto-start the detection when the app is started.
+
+### Activity Detection / Camera Detection
+Switch between camera and activity detection for use time.
 
 ### Reset
 All the parental settings will be reset to default.
